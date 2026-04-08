@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///D:/Rimsha/OPTIVAA/optivaa/src/app/contact/page.tsx"],"sourcesContent":["import React from 'react';\r\n\r\nexport default function ContactPage() {\r\n  return (\r\n    <main style={{ padding: 20 }}>\r\n      <h2>Contact</h2>\r\n      <p>Contact us at support@optivaa.example or call +1-555-1234.</p>\r\n    </main>\r\n  );\r\n}"],"names":["ContactPage","style","padding"],"mappings":";;;;;;AAEe,SAASA;IACtB,qBACE,8OAAC;QAAKC,OAAO;YAAEC,SAAS;QAAG;;0BACzB,8OAAC;0BAAG;;;;;;0BACJ,8OAAC;0BAAE;;;;;;;;;;;;AAGT"}}]
+}

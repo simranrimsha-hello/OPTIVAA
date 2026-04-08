@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///D:/Rimsha/OPTIVAA/optivaa/src/app/admin/dashboard/patients/page.tsx"],"sourcesContent":["import React from 'react';\r\n\r\nconst PatientsPage = () => {\r\n  return (\r\n    <div>\r\n      <h1>Patients Details</h1>\r\n      <p>Coming soon: List and manage all patients here.</p>\r\n    </div>\r\n  );\r\n};\r\n\r\nexport default PatientsPage;\r\n"],"names":["PatientsPage"],"mappings":";;;;;;AAEA,MAAMA,eAAe;IACnB,qBACE,8OAAC;;0BACC,8OAAC;0BAAG;;;;;;0BACJ,8OAAC;0BAAE;;;;;;;;;;;;AAGT;uCAEeA"}}]
+}

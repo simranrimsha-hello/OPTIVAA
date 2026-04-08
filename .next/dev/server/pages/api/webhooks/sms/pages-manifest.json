@@ -1,0 +1,3 @@
+{
+  "/api/webhooks/sms": "pages/api/webhooks/sms.js"
+}

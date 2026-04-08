@@ -1,0 +1,33 @@
+{
+  "name": "optivaa",
+  "version": "1.0.0",
+  "description": "A next-generation patient engagement, automation, and growth platform for dental clinics.",
+  "main": "src/app/page.tsx",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.101.1",
+    "inngest": "latest",
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "twilio": "latest"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "latest",
+    "typescript": "^5.8.0"
+  },
+  "keywords": [
+    "patient engagement",
+    "automation",
+    "dental clinics"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
