@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///D:/Rimsha/OPTIVAA/optivaa/src/app/admin/dashboard/appointments/page.tsx"],"sourcesContent":["import React from 'react';\r\n\r\nconst AppointmentsPage = () => {\r\n  return (\r\n    <div>\r\n      <h1>Appointments Details</h1>\r\n      <p>Coming soon: List and manage all appointments here.</p>\r\n    </div>\r\n  );\r\n};\r\n\r\nexport default AppointmentsPage;\r\n"],"names":["AppointmentsPage"],"mappings":";;;;;;AAEA,MAAMA,mBAAmB;IACvB,qBACE,8OAAC;;0BACC,8OAAC;0BAAG;;;;;;0BACJ,8OAAC;0BAAE;;;;;;;;;;;;AAGT;uCAEeA"}}]
-}

@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///D:/Rimsha/OPTIVAA/optivaa/src/app/services/page.tsx"],"sourcesContent":["import React from 'react';\r\n\r\nexport default function ServicesPage() {\r\n  return (\r\n    <main style={{ padding: 20 }}>\r\n      <h2>Services</h2>\r\n      <p>We provide SMS reminders, online booking, 2-way messaging, and PMS integrations.</p>\r\n    </main>\r\n  );\r\n}"],"names":["ServicesPage","style","padding"],"mappings":";;;;;;AAEe,SAASA;IACtB,qBACE,8OAAC;QAAKC,OAAO;YAAEC,SAAS;QAAG;;0BACzB,8OAAC;0BAAG;;;;;;0BACJ,8OAAC;0BAAE;;;;;;;;;;;;AAGT"}}]
-}
